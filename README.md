@@ -1,6 +1,6 @@
-# Jhony Alexander Boyacá Nova
-
-**Full Stack Developer | Backend & API Integrations | AI Automation**
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Jhony Alexander Boyacá Nova — Full Stack Developer, Backend, APIs, AI Automation and Cloud" width="100%">
+</p>
 
 Colombia · 5+ years of experience in web development
 
